@@ -1,0 +1,16 @@
+﻿@model CategoryCreateVM
+<div class="row">
+    <div class="container mt-5">
+        <form method="post" asp-action="Create" class="forms-sample m-5">
+            <div class="form-group">
+                <label>Name</label>
+                <input asp-for="Name" class="form-control w-100>
+                <span class=""></span>
+            </div>
+            <button type="submit" class="btn-btn-primary me-2">Submit</button>
+            <a asp-action="Index" class="btn btn-light">
+                Cancel
+            </a>
+        </form>
+    </div>
+</div>

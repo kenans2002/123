@@ -1,0 +1,42 @@
+﻿@model BlogDetailUIVM
+<div class="container py-5">
+    <div class="row">
+        <!-- Product Images -->
+        <div class="col-md-6 mb-4">
+            <div class="card">
+                <img src="~/client/img/@Model.Image.FirstOrDefault(m=>m.IsMain).Image" class="card-img-top" alt="Product Image">
+                <div class="card-body">
+                    <div class="row g-2">
+                        @foreach(var item in Model.Image)
+                        {
+                            <div class="col-3">
+                                 <img src="~/client/img/@item.Image" class="img-thumbnail" alt="Thumbnail 1"> 
+                            </div>
+                        }
+                        
+                       
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product Details -->
+        <div class="col-md-6">
+            <h1 class="h2 mb-3">@Model.Tirtle</h1>
+            <div class="mb-3">
+                <span class="h4 me-2">@Model.Date</span>
+            </div>
+
+            <p class="mb-4">
+                @Model.Description
+            </p>
+
+
+          
+
+            
+
+            
+        </div>
+    </div>
+</div>

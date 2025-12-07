@@ -1,0 +1,8 @@
+﻿namespace FiorelloBackend.Models
+{
+    public class Setting: BaseEntity
+    {
+        public string Key { get; set; }
+        public string Valuey { get; set; }
+    }
+}

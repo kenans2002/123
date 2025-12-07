@@ -1,0 +1,357 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|c:\\users\\asus\\desktop\\fiorellobackend\\fiorellobackend\\fiorellobackend\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|solutionrelative:fiorellobackend\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|c:\\users\\asus\\desktop\\fiorellobackend\\fiorellobackend\\fiorellobackend\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|solutionrelative:fiorellobackend\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|c:\\users\\asus\\desktop\\fiorellobackend\\fiorellobackend\\fiorellobackend\\viewmodels\\categories\\categoryvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|solutionrelative:fiorellobackend\\viewmodels\\categories\\categoryvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|c:\\users\\asus\\desktop\\fiorellobackend\\fiorellobackend\\fiorellobackend\\services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|solutionrelative:fiorellobackend\\services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|c:\\users\\asus\\desktop\\fiorellobackend\\fiorellobackend\\fiorellobackend\\services\\interfaces\\iblogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|solutionrelative:fiorellobackend\\services\\interfaces\\iblogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|c:\\users\\asus\\desktop\\fiorellobackend\\fiorellobackend\\fiorellobackend\\areas\\admin\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|solutionrelative:fiorellobackend\\areas\\admin\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|c:\\users\\asus\\desktop\\fiorellobackend\\fiorellobackend\\fiorellobackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|solutionrelative:fiorellobackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|c:\\users\\asus\\desktop\\fiorellobackend\\fiorellobackend\\fiorellobackend\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|solutionrelative:fiorellobackend\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|c:\\users\\asus\\desktop\\fiorellobackend\\fiorellobackend\\fiorellobackend\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|solutionrelative:fiorellobackend\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|c:\\users\\asus\\desktop\\fiorellobackend\\fiorellobackend\\fiorellobackend\\viewmodels\\categories\\categorycreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|solutionrelative:fiorellobackend\\viewmodels\\categories\\categorycreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|c:\\users\\asus\\desktop\\fiorellobackend\\fiorellobackend\\fiorellobackend\\viewmodels\\categories\\categoryuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|solutionrelative:fiorellobackend\\viewmodels\\categories\\categoryuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|c:\\users\\asus\\desktop\\fiorellobackend\\fiorellobackend\\fiorellobackend\\areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|solutionrelative:fiorellobackend\\areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|c:\\users\\asus\\desktop\\fiorellobackend\\fiorellobackend\\fiorellobackend\\wwwroot\\client\\js\\script.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|solutionrelative:fiorellobackend\\wwwroot\\client\\js\\script.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|c:\\users\\asus\\desktop\\fiorellobackend\\fiorellobackend\\fiorellobackend\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|solutionrelative:fiorellobackend\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|c:\\users\\asus\\desktop\\fiorellobackend\\fiorellobackend\\fiorellobackend\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|solutionrelative:fiorellobackend\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|c:\\users\\asus\\desktop\\fiorellobackend\\fiorellobackend\\fiorellobackend\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|solutionrelative:fiorellobackend\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|c:\\users\\asus\\desktop\\fiorellobackend\\fiorellobackend\\fiorellobackend\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|solutionrelative:fiorellobackend\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|c:\\users\\asus\\desktop\\fiorellobackend\\fiorellobackend\\fiorellobackend\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|solutionrelative:fiorellobackend\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|c:\\users\\asus\\desktop\\fiorellobackend\\fiorellobackend\\fiorellobackend\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|solutionrelative:fiorellobackend\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|c:\\users\\asus\\desktop\\fiorellobackend\\fiorellobackend\\fiorellobackend\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{192B75BD-3E4D-45DC-A310-83A2048760B0}|FiorelloBackend\\FiorelloBackend.csproj|solutionrelative:fiorellobackend\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Program.cs",
+              "RelativeDocumentMoniker": "FiorelloBackend\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Program.cs",
+              "RelativeToolTip": "FiorelloBackend\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T01:59:26.079Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IBlogService.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Services\\Interfaces\\IBlogService.cs",
+              "RelativeDocumentMoniker": "FiorelloBackend\\Services\\Interfaces\\IBlogService.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Services\\Interfaces\\IBlogService.cs",
+              "RelativeToolTip": "FiorelloBackend\\Services\\Interfaces\\IBlogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T10:52:06.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "FiorelloBackend\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "RelativeToolTip": "FiorelloBackend\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T04:53:50.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "FiorelloBackend\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "FiorelloBackend\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAABUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T03:15:28.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "FiorelloBackend\\Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Services\\CategoryService.cs*",
+              "RelativeToolTip": "FiorelloBackend\\Services\\CategoryService.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBQAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T04:25:17.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Services\\Interfaces\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "FiorelloBackend\\Services\\Interfaces\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Services\\Interfaces\\ICategoryService.cs",
+              "RelativeToolTip": "FiorelloBackend\\Services\\Interfaces\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T04:23:49.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoryVM.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\ViewModels\\Categories\\CategoryVM.cs",
+              "RelativeDocumentMoniker": "FiorelloBackend\\ViewModels\\Categories\\CategoryVM.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\ViewModels\\Categories\\CategoryVM.cs",
+              "RelativeToolTip": "FiorelloBackend\\ViewModels\\Categories\\CategoryVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T04:21:07.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "FiorelloBackend\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "FiorelloBackend\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAowA8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T13:02:02.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "FiorelloBackend\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "FiorelloBackend\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T03:14:06.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CategoryCreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\ViewModels\\Categories\\CategoryCreateVM.cs",
+              "RelativeDocumentMoniker": "FiorelloBackend\\ViewModels\\Categories\\CategoryCreateVM.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\ViewModels\\Categories\\CategoryCreateVM.cs",
+              "RelativeToolTip": "FiorelloBackend\\ViewModels\\Categories\\CategoryCreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T07:07:41.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CategoryUIVM.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\ViewModels\\Categories\\CategoryUIVM.cs",
+              "RelativeDocumentMoniker": "FiorelloBackend\\ViewModels\\Categories\\CategoryUIVM.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\ViewModels\\Categories\\CategoryUIVM.cs",
+              "RelativeToolTip": "FiorelloBackend\\ViewModels\\Categories\\CategoryUIVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T07:26:32.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "FiorelloBackend\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "FiorelloBackend\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T03:44:20.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "FiorelloBackend\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "FiorelloBackend\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T03:12:37.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "FiorelloBackend\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "FiorelloBackend\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T03:14:46.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FiorelloBackend\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FiorelloBackend\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAAAKsAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T02:54:42.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "script.js",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\wwwroot\\client\\js\\script.js",
+              "RelativeDocumentMoniker": "FiorelloBackend\\wwwroot\\client\\js\\script.js",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\wwwroot\\client\\js\\script.js",
+              "RelativeToolTip": "FiorelloBackend\\wwwroot\\client\\js\\script.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-06T14:54:32.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "FiorelloBackend\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "FiorelloBackend\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T13:01:05.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "FiorelloBackend\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\appsettings.Development.json",
+              "RelativeToolTip": "FiorelloBackend\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-06T13:01:24.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "FiorelloBackend\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "FiorelloBackend\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T04:32:10.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "FiorelloBackend\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\FiorelloBackend\\FiorelloBackend\\FiorelloBackend\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "FiorelloBackend\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T04:04:58.781Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
